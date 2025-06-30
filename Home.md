@@ -1,12 +1,13 @@
-
 Este script en Python está diseñado para modelar, generar mallas y resolver problemas relacionados con la conductividad efectiva y la porosidad de un modelo de hueso cortical. A continuación, te explico las principales secciones del código:
 
 ---
 
-1. Propósito del script
+### **1. Propósito del script**
 El script genera un modelo geométrico de hueso cortical con osteones, canales de Havers y canales de Volkmann. Utiliza herramientas como **Gmsh** para crear geometrías y mallas, y **FEniCSx** para resolver problemas de conductividad eléctrica en el modelo.
 
-2. Estructura del código
+---
+
+### **2. Estructura del código**
 
 #### **Importaciones**
 El script importa varias bibliotecas:
